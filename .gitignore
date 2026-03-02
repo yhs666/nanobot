@@ -1,0 +1,27 @@
+# Build results
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+
+# User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# VS Code
+.vscode/
+.vs/
+
+# Environment
+.env
+*.env
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Config and workspace (these are user-specific, not part of the source)
+.nanobot/

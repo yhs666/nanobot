@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36915.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NanoBot", "NanoBot.csproj", "{92CF64DF-B6E0-764B-4970-F80A4F63DA5E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{92CF64DF-B6E0-764B-4970-F80A4F63DA5E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{92CF64DF-B6E0-764B-4970-F80A4F63DA5E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{92CF64DF-B6E0-764B-4970-F80A4F63DA5E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{92CF64DF-B6E0-764B-4970-F80A4F63DA5E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {86F126D6-B7E7-4175-85A9-64370154E18B}
+	EndGlobalSection
+EndGlobal

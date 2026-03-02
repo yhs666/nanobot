@@ -1,0 +1,20 @@
+version: '3.8'
+
+services:
+  nanobot-gateway:
+    build: .
+    environment:
+      - HOME=/home/nanobot
+    volumes:
+      - ~/.nanobot:/home/nanobot/.nanobot
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
+
+  nanobot-cli:
+    build: .
+    environment:
+      - HOME=/home/nanobot
+    volumes:
+      - ~/.nanobot:/home/nanobot/.nanobot
+    entrypoint: ["dotnet", "nanobot.dll"]

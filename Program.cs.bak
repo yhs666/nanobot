@@ -1,0 +1,19 @@
+        private static ChannelManager? _channelManagerInstance;
+
+        private static void SendMessageToChannel(string channel, string chatId, string content)
+        {
+            if (_channelManagerInstance != null)
+            {
+                _channelManagerInstance.SendMessageToChannelAsync(channel, content, chatId).Wait();
+            }
+            else
+            {
+                Console.WriteLine($"[MessageTool] Would send to {channel}:{chatId}: {content}");
+            }
+        }
+
+        private static void SpawnSubagent(string task, string label, string originChannel, string originChatId)
+        {
+            Console.WriteLine($"[SpawnTool] Would spawn subagent for task: {task} (label: {label})");
+            // TODO: Implement actual subagent spawning once SubagentManager is created
+        }
